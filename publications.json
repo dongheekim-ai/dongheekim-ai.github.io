@@ -1,6 +1,34 @@
 {
   "publications": [
     {
+      "title": "Knowing What to Find, Struggling to Apply the Operation: Input-Adaptive Steering for Video Spatial Reasoning",
+      "authors": [
+        "Dong-Hee Kim*",
+        "Haewon Jeong*",
+        "Donghyun Kim"
+      ],
+      "venue": "Under review",
+      "thumbnail": "images/thumbs/opsteer.jpg",
+      "selected": 1,
+      "award": ""
+    },
+    {
+      "title": "REEL: Learning a Video Retriever to Match Event Order and Local Content",
+      "authors": [
+        "Seonwoo Choi*",
+        "Dong-Hee Kim*",
+        "Juyeon Ko",
+        "Youngju Choi",
+        "Il Hyeon Mun",
+        "Hyunwoo J. Kim",
+        "Donghyun Kim"
+      ],
+      "venue": "Under review",
+      "thumbnail": "images/thumbs/reel.jpg",
+      "selected": 1,
+      "award": ""
+    },
+    {
       "title": "Grounding Confusable Movie Moments",
       "authors": [
         "Dong-Hee Kim*",
