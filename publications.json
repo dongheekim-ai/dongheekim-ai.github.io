@@ -90,7 +90,8 @@
       "award": "",
       "links": {
         "pdf": "https://arxiv.org/pdf/2603.13433",
-        "project": "https://groundedplanning.github.io/GroundedPlanning/"
+        "project": "https://groundedplanning.github.io/GroundedPlanning/",
+        "data": "https://huggingface.co/datasets/utl-embodiedai/GroundedPlanBench"
       }
     },
     {
