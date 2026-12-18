@@ -23,10 +23,13 @@
         "Hyunwoo J. Kim",
         "Donghyun Kim"
       ],
-      "venue": "Under review",
+      "venue": "Preprint, 2026",
       "thumbnail": "images/thumbs/reel.jpg",
       "selected": 1,
-      "award": ""
+      "award": "",
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2612.23739"
+      }
     },
     {
       "title": "Grounding Confusable Movie Moments",
